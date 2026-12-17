@@ -48,3 +48,5 @@ in the FLASH format, and no GPU run has been made.
 
 This work started from the MagShockZ workflow in
 [OSIRIS-FLASH-Interface](https://github.com/tsung1029/OSIRIS-FLASH-Interface) by David Schneidinger.
+
+All questions and requests should go to Frank Tsung at tsung@physics.ucla.edu.
